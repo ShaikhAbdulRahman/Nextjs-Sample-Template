@@ -1,0 +1,12 @@
+{
+  "extends": ["next/core-web-vitals", "prettier"],
+  "plugins": ["prettier"],
+  "rules": {
+    "prettier/prettier": "error",
+    "no-unused-vars": "warn",
+    "no-console": "warn",
+    "prefer-const": "error",
+    "react/self-closing-comp": "warn",
+    "react/jsx-sort-props": ["warn", { "callbacksLast": true, "shorthandFirst": true }]
+  }
+}
