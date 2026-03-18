@@ -58,7 +58,9 @@ export default function CardsPage() {
               key={card.id}
               className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
             >
-              <span className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${card.color}`}>
+              <span
+                className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${card.color}`}
+              >
                 {card.tag}
               </span>
               <h2 className="mt-4 text-lg font-semibold text-gray-800">{card.title}</h2>
