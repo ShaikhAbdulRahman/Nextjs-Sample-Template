@@ -4,7 +4,7 @@ type ButtonProps = {
   variant?: 'primary' | 'secondary';
 };
 
-export default function Button({ label, onClick, variant = 'primary' }: ButtonProps) {
+const Button = ({ label, onClick, variant = 'primary' }: ButtonProps) => {
   const base = 'rounded px-4 py-2 font-medium transition-colors';
   const styles = {
     primary: 'bg-blue-600 text-white hover:bg-blue-700',
@@ -16,4 +16,11 @@ export default function Button({ label, onClick, variant = 'primary' }: ButtonPr
       {label}
     </button>
   );
-}
+};
+
+Button.defaultProps = {
+  onClick: undefined,
+  variant: 'primary',
+};
+
+export default Button;

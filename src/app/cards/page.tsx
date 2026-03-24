@@ -1,3 +1,7 @@
+'use client';
+
+import { useRouter } from 'next/navigation';
+
 const cards = [
   {
     id: 1,
@@ -43,7 +47,9 @@ const cards = [
   },
 ];
 
-export default function CardsPage() {
+const CardsPage = () => {
+  const router = useRouter();
+
   return (
     <main className="min-h-screen bg-gray-50 px-6 py-12">
       <div className="mx-auto max-w-5xl">
@@ -70,11 +76,17 @@ export default function CardsPage() {
         </div>
 
         <div className="mt-10 text-center">
-          <a className="text-sm text-blue-600 hover:underline" href="/">
+          <button
+            className="text-sm text-blue-600 hover:underline"
+            type="button"
+            onClick={() => router.back()}
+          >
             ← Back to Home
-          </a>
+          </button>
         </div>
       </div>
     </main>
   );
-}
+};
+
+export default CardsPage;
